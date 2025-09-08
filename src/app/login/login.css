@@ -1,0 +1,35 @@
+form{
+    position: absolute;
+    top: 20%;
+    left: 35%;
+    border: 1px solid black;
+    background-color: beige;
+    border-radius: 10   px;
+    width: 20%;
+    height: 30%;
+    text-align: center;
+    padding-top: 40px;
+    padding-bottom: 130px;
+    border: none;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+input{
+    height: 30px;
+    border: none;
+    width: 100%;
+    border-radius: 10px;
+}
+button{
+    padding: 10px;
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    background-color: aquamarine;
+    border-radius: 10px;
+}
+label {
+  display: block;
+  text-align: left;
+  margin-bottom: 5px;
+}

@@ -1,1 +1,11 @@
-<p>sign-up works!</p>
+<form [formGroup]="signupForm" (ngSubmit)="onSubmit()">
+    <label>Email </label>
+    <input formControlName="email" type="email"><br><br>
+    <label>Password</label>
+    <input formControlName="password" type="password"><br><br>
+    <label>Confirm Password</label>
+    <input formControlName="confirmPassword" type="password"><br><br>
+    <button type="submit">SignUp</button>
+    <h3>Already have an account?</h3>
+    <button (click)="GotoLogin()">Login</button>
+</form>
