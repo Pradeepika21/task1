@@ -13,8 +13,8 @@ export class Login {
   loginForm: FormGroup;
   constructor(private fb: FormBuilder, private router:Router){
     this.loginForm = this.fb.group({
-    email:['',[Validators.required],[Validators.email]],
-    password:['',[Validators.required],[Validators.minLength(6)]]
+    email:['',[Validators.required , Validators.email]],
+    password:['',[Validators.required , Validators.minLength(6)]]
     });
   }
 

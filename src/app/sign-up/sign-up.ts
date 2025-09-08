@@ -18,12 +18,24 @@ export class SignUp {
   });
   }
    onSubmit(){
+    const email=this.signupForm.value;
     console.log('Form submitted:', this.signupForm.value);
-    if(this.signupForm.valid){
-      const users=JSON.parse(localStorage.getItem('users') || '[]');
+    if(this.signupForm.valid){ //checks if all inputs are filled
+      //Fetch old users from localStorage
+    const users=JSON.parse(localStorage.getItem('users') || '[]');
+         //Check if email already exists
+    const exists = users.some((u: any) => u.email === email);
+
+    if (exists) {
+      alert('Email already registered! Please login instead.');
+      this.router.navigate(['/login']);
+      return; // stop further execution
+    }
+      //Add new user
       users.push(this.signupForm.value);
+      //Save back to localStorage
       localStorage.setItem('users',JSON.stringify(users));
-      alert('Registration successfull! Please Login')
+      alert('Sign Up successfull! Please Login now')
       this.router.navigate(['/login'])
     }
   }
