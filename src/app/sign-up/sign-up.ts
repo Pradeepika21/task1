@@ -9,6 +9,7 @@ import { Router } from '@angular/router';
   styleUrl: './sign-up.css'
 })
 export class SignUp {
+  //reactive-form
   signupForm:FormGroup;
   constructor(private fb:FormBuilder, private router: Router){
     this.signupForm=this.fb.group({
@@ -24,7 +25,7 @@ export class SignUp {
       //Fetch old users from localStorage
     const users=JSON.parse(localStorage.getItem('users') || '[]');
          //Check if email already exists
-    const exists = users.some((u: any) => u.email === email);
+    const exists = users.find((u: any) => u.email === email);
 
     if (exists) {
       alert('Email already registered! Please login instead.');

@@ -1,9 +1,12 @@
-<form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
-    <label>Email </label>
-    <input formControlName="email" type="email"><br><br>
-    <label>Password</label>
-    <input formControlName="password" type="password"><br><br>
-    <button type="submit">Login</button>
-    <h3>New user?</h3>
-    <button (click)="GotoSignup()">Sign up</button>
-</form>
+ <div class="changecolor">
+    <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+        <h1>Welcome back!</h1>
+        <label>Email </label>
+        <input formControlName="email" type="email"><br><br>
+        <label>Password</label>
+        <input formControlName="password" type="password"><br><br>
+        <button type="submit">Login</button>
+        <h3>New user?</h3>
+        <button (click)="GotoSignup()">Sign up</button>
+    </form>
+ </div>
